@@ -1,4 +1,4 @@
-module github.tools.sap/erp4sme/cap-operator-tools/hack
+module TODO
 
 go 1.26.5
 
