@@ -1,4 +1,4 @@
-module github.tools.sap/erp4sme/cap-operator-tools/hack
+module github.com/cap-js/cap-operator-plugin/hack
 
 go 1.26.5
 
