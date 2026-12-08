@@ -1,4 +1,4 @@
-module TODO
+module github.com/cap-js/cap-operator-plugin/hack
 
 go 1.26.5
 
